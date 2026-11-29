@@ -30,5 +30,6 @@ A collection of casual browser games to play together with friends remotely.
 	- Guess a song by listening to its first couple of seconds
 - [Parlour](https://parlour.cards)
 	- Classic card games (Hearts, Euchre, Spades, Cribbage, Poker and more) with friends over a room code, no account needed
+- [Ceshousu Speed Challenges](https://ceshousu.com/en/collections/fast-burst-cps-and-aim-challenges/): Instant browser CPS, reaction time, and aim challenges with zero-login shareable challenge links to beat friends' scores
 
 You may find more games at [r/WebGames](https://www.reddit.com/r/WebGames).
