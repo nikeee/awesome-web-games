@@ -32,6 +32,7 @@ You may find more games at [r/WebGames](https://www.reddit.com/r/WebGames).
 
 ## Games Built By AI
 We get tons of PRs of games built by AI. We don't want to mix them with the games above. Here they are:
+- [Zuzeee](https://www.reddit.com/r/zuzeee_daily/): Daily path-tracing puzzle that runs inside a Reddit post (Devvit app); same shared board for everyone, streaks and comment leaderboards.
 - [Parlour](https://parlour.cards)
 	- Classic card games (Hearts, Euchre, Spades, Cribbage, Poker and more) with friends over a room code
 - [Plain Game](https://plaingame.fun/): Daily estimation game; send friends a challenge link and compare scores on the same seven rounds
