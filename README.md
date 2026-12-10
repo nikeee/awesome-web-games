@@ -7,6 +7,8 @@ A collection of casual browser games to play together with friends remotely.
 		- [Drawception](https://drawception.com)
 - [Codenames](https://codenames.game)
 	- Online version of the board game
+- [CheckersClub](https://checkersclub.com/)
+	- Online checkers with casual multiplayer, private challenges, computer opponents, and several draughts variants
 - [Spyfall](https://spyfall.adrianocola.com)
 	- Online wersion of the board game Spyfall / Agent Undercover
 - [Geotastic](https://geotastic.de)
