@@ -27,6 +27,8 @@ A collection of casual browser games to play together with friends remotely.
 	- Topic Helper: https://soratenshi.github.io/whatsamusic-topic-picker
 - [Songless](https://lessgames.com/songless)
 	- Guess a song by listening to its first couple of seconds
+- [Guess The Animal](https://guesstheanimalgame.com/)
+	- Guess the daily mystery species across 365 animals using Linnaean taxonomy clues, wildlife photos, and field-recorded calls
 
 You may find more games at [r/WebGames](https://www.reddit.com/r/WebGames).
 
