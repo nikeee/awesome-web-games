@@ -1,0 +1,35 @@
+name: Require star
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  check:
+    if: github.event.pull_request.user.login != github.repository_owner
+    runs-on: ubuntu-slim
+    steps:
+      - name: Reject PR if author has not starred the repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BLOCK_TOKEN: ${{ secrets.BLOCK_TOKEN }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          stargazers=$(gh api --paginate "repos/$GITHUB_REPOSITORY/stargazers" --jq '.[].login')
+          if grep -qxF "$AUTHOR" <<< "$stargazers"; then
+            echo "$AUTHOR starred the repo"
+            exit 0
+          fi
+
+          gh pr close "$PR" -R "$GITHUB_REPOSITORY" \
+            --comment "Did not read+fulfill the requirements. PR rejected and blocked from further contributions."
+
+          if [ -n "$BLOCK_TOKEN" ]; then
+            GH_TOKEN="$BLOCK_TOKEN" gh api -X PUT "user/blocks/$AUTHOR"
+          else
+            echo "::warning::BLOCK_TOKEN not set, $AUTHOR was not blocked"
+          fi
