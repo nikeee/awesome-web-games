@@ -44,6 +44,7 @@ We get tons of PRs of games built by AI. We don't want to mix them with the game
 - [Guess The Animal](https://guesstheanimalgame.com/) - Daily browser animal taxonomy and wildlife sound guessing game across 365 species, 730 photos, and 201 field recordings; zero ads or sign-up.
 - [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) - Daily 5-tin Japanese tea kanji reading challenge with spoiler-free share grids, a 10-tin mastery run, and head-to-head challenge links to play against friends; free in the browser, no account required.
 - [Cards & Puzzles](https://cardsandpuzzles.com): Free browser card tables (Hearts, Euchre, Spades, Cribbage and more) to play online with friends or with computer seats; no account needed
+- [zudo](https://zu-do.com/): 31 free browser games in English and Turkish; play Okey with friends at an online table via an invite link, Hangman online, or Backgammon and party games on one shared device; bots fill empty seats, no account needed
 
 - [Gumivoo](https://dlecentral.com/play/gumivoo) - Daily jelly-slice polyomino puzzle: cut a jelly shape into two pieces and reassemble them into a perfect square without rotating across 3 daily rounds plus practice; free in the browser, no sign-up.
 - [Spoilers Ahead](https://dlecentral.com/play/spoilers-ahead) - Daily movie plot deduction quiz where words from a famous film synopsis unlock step by step and you guess the movie in 6 tries; free in the browser, no account required.
